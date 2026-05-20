@@ -1,0 +1,20 @@
+# Project ignores for Advanced Learning Tracker
+# PHP / vendor
+vendor/
+composer.lock
+
+# Node / build
+node_modules/
+dist/
+
+# Local dev files
+cookie.txt
+*.sql
+dump_*/
+
+# OS files
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+*.zip
