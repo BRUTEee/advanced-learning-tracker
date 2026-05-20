@@ -32,13 +32,13 @@ Built using PHP, MySQL, JavaScript, HTML5, and CSS3.
 ## Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](https://github.com/BRUTEee/advanced-learning-tracker/blob/main/screenshots/Dashboard.png?raw=true)
 
 ### Learning Roadmap
-![Roadmap](screenshots/roadmap.png)
+![Roadmap](https://github.com/BRUTEee/advanced-learning-tracker/blob/main/screenshots/Roadmap.png?raw=true)
 
-### Analytics
-![Analytics](screenshots/analytics.png)
+### Authentication
+![Authentication](https://github.com/BRUTEee/advanced-learning-tracker/blob/main/screenshots/Sign-up.png?raw=true)
 
 ---
 
@@ -145,15 +145,3 @@ advanced-learning-tracker/
 - Cloud Synchronization
 - Dark/Light Theme Toggle
 - Team Collaboration Features
-
----
-
-## Author
-
-Ayush Pathak
-
----
-
-## License
-
-This project is developed for academic and educational purposes.
